@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Melofy Features - Offline Playback, Synced Lyrics & Playlists</title>
+  <meta name="description" content="Explore verified features in Melofy v1.3.0 for Android: offline MediaStore playback, synced LRCLIB lyrics, custom playlists, drag-to-reorder queue, and home widget.">
+  <link rel="canonical" href="https://bestminders.github.io/melofy/features.html">
+  <link rel="icon" type="image/png" href="app_logo.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Melofy Features - Offline Playback, Synced Lyrics & Playlists">
+  <meta property="og:description" content="See everything included in Melofy v1.3.0 for Android.">
+  <meta property="og:url" content="https://bestminders.github.io/melofy/features.html">
+  <meta property="og:image" content="https://bestminders.github.io/melofy/app_logo.png">
+
+  <!-- Google Fonts: Fraunces & Manrope -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#FDFBF7',
+            cream: '#F5EFE3',
+            ink: '#111111',
+            charcoal: '#1C1C1C',
+            borderWarm: '#E8E0D0',
+            goldAccent: {
+              DEFAULT: '#A67C00',
+              hover: '#8A6500',
+              light: '#FAF3E3'
+            }
+          },
+          fontFamily: {
+            serif: ['"Fraunces"', 'Georgia', 'serif'],
+            sans: ['"Manrope"', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #FDFBF7; color: #141414; font-family: 'Manrope', -apple-system, sans-serif; }
+    .font-serif-title { font-family: 'Fraunces', Georgia, serif; }
+    .paper-grain {
+      background-image: radial-gradient(rgba(17, 17, 17, 0.04) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+    .feature-card {
+      background: #FFFFFF;
+      border: 1.5px solid #E8E0D0;
+      border-radius: 12px;
+      transition: all 0.25s ease;
+    }
+    .feature-card:hover {
+      border-color: #A67C00;
+      box-shadow: 0 12px 26px -6px rgba(17, 17, 17, 0.08);
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#FAF3E3] selection:text-[#111111]">
+
+  <!-- Navigation Header -->
+  <header class="bg-[#FDFBF7]/95 backdrop-blur-md sticky top-0 z-40 border-b border-[#E8E0D0]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="./" class="flex items-center gap-3">
+        <img src="app_logo.png" alt="Melofy App Logo" class="w-10 h-10 rounded-xl border border-[#E8E0D0] object-cover">
+        <div>
+          <span class="font-serif-title text-2xl font-bold tracking-tight text-[#141414] block leading-none">Melofy</span>
+          <span class="text-[11px] uppercase tracking-[0.14em] font-semibold text-[#A67C00] block mt-1">Version 1.3.0 &bull; Android</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-[#5C5A54]">
+        <a href="./" class="hover:text-[#141414] transition-colors">Home</a>
+        <a href="features.html" class="text-[#141414] font-bold">Features</a>
+        <a href="faq.html" class="hover:text-[#141414] transition-colors">FAQ</a>
+        <a href="privacy" class="hover:text-[#141414] transition-colors">Privacy Policy</a>
+      </nav>
+
+      <a href="https://play.google.com/store/apps/details?id=com.bestminders.melofy" target="_blank" rel="noopener noreferrer" class="h-11 px-5 rounded-xl bg-[#111111] hover:bg-[#A67C00] text-white font-semibold text-sm inline-flex items-center gap-2 transition-colors">
+        Get on Google Play &rarr;
+      </a>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="paper-grain py-16 lg:py-24 border-b border-[#E8E0D0]">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
+      <span class="inline-block px-3.5 py-1 rounded-full bg-[#FAF3E3] border border-[#E8E0D0] text-[11px] font-semibold uppercase tracking-[0.14em] text-[#A67C00]">
+        VERIFIED IN VERSION 1.3.0
+      </span>
+      <h1 class="font-serif-title text-4xl sm:text-5xl font-bold text-[#141414] leading-[1.1] tracking-tight">
+        Focused features built for <i class="text-[#A67C00] font-normal">reliable</i> daily playback.
+      </h1>
+      <p class="text-base sm:text-lg text-[#5C5A54] leading-relaxed">
+        Every feature listed here is live in Melofy v1.3.0. Play stored tracks offline, discover online songs, manage playlists, and control playback right from your lock screen or home widget.
+      </p>
+    </div>
+  </section>
+
+  <!-- Features Grid -->
+  <section class="py-16 lg:py-24 bg-[#F5EFE3] border-b border-[#E8E0D0]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <div class="feature-card p-7 space-y-2.5">
+          <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#A67C00]">01 &bull; Local Storage</span>
+          <h2 class="font-serif-title text-2xl font-bold text-[#141414]">Offline Local Audio Playback</h2>
+          <p class="text-sm text-[#5C5A54] leading-relaxed">
+            The Device Audio tab reads supported audio files (MP3, M4A, WAV, FLAC) from your phone storage and external SD card using Android MediaStore. Listen anywhere without mobile data.
+          </p>
+        </div>
+
+        <div class="feature-card p-7 space-y-2.5">
+          <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#A67C00]">02 &bull; Discovery</span>
+          <h2 class="font-serif-title text-2xl font-bold text-[#141414]">Online Search &amp; Streaming</h2>
+          <p class="text-sm text-[#5C5A54] leading-relaxed">
+            Search tracks online, browse language and region-based home picks, and keep music going with smart autoplay recommendations. Coarse location is strictly optional.
+          </p>
+        </div>
+
+        <div class="feature-card p-7 space-y-2.5">
+          <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#A67C00]">03 &bull; Lyrics</span>
+          <h2 class="font-serif-title text-2xl font-bold text-[#141414]">Synced Lyrics &amp; Offset Control</h2>
+          <p class="text-sm text-[#5C5A54] leading-relaxed">
+            View time-synced lyrics fetched from LRCLIB. Once loaded, lyrics stay cached locally on your device so you can adjust timing offset and read them offline.
+          </p>
+        </div>
+
+        <div class="feature-card p-7 space-y-2.5">
+          <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#A67C00]">04 &bull; Library</span>
+          <h2 class="font-serif-title text-2xl font-bold text-[#141414]">Custom Playlists &amp; Liked Songs</h2>
+          <p class="text-sm text-[#5C5A54] leading-relaxed">
+            Create new playlists, rename them anytime, add or remove tracks, and keep your favorite songs in one place. Everything is saved locally on your phone.
+          </p>
+        </div>
+
+        <div class="feature-card p-7 space-y-2.5">
+          <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#A67C00]">05 &bull; Playback</span>
+          <h2 class="font-serif-title text-2xl font-bold text-[#141414]">Queue Reordering, Shuffle &amp; Repeat</h2>
+          <p class="text-sm text-[#5C5A54] leading-relaxed">
+            Drag and drop songs in your active queue to set the exact order you want next. Switch between shuffle and repeat (off, all, or single track).
+          </p>
+        </div>
+
+        <div class="feature-card p-7 space-y-2.5">
+          <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#A67C00]">06 &bull; System Integration</span>
+          <h2 class="font-serif-title text-2xl font-bold text-[#141414]">Widget, Lock Screen &amp; Adaptive Theme</h2>
+          <p class="text-sm text-[#5C5A54] leading-relaxed">
+            Keep music playing in the background with media notification controls, an Android home screen widget, and clean light or dark theme support.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="mt-12 flex flex-wrap items-center gap-4">
+        <a href="https://play.google.com/store/apps/details?id=com.bestminders.melofy" target="_blank" rel="noopener noreferrer" class="h-[52px] px-6 rounded-xl bg-[#111111] hover:bg-[#A67C00] text-white font-semibold text-sm inline-flex items-center gap-2 transition-colors">
+          Download Melofy on Google Play &rarr;
+        </a>
+        <a href="faq.html" class="h-[52px] px-6 rounded-xl bg-[#FFFFFF] border border-[#E8E0D0] hover:border-[#A67C00] text-[#141414] font-semibold text-sm inline-flex items-center gap-2 transition-colors">
+          Read Frequently Asked Questions
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#1C1C1C] text-[#A8A8A8] text-xs py-12 border-t border-[#2A2A2A]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div class="space-y-2">
+        <div class="flex items-center gap-2.5">
+          <img src="app_logo.png" alt="Melofy Logo" class="w-7 h-7 rounded-lg object-cover">
+          <span class="font-serif-title text-lg font-bold text-white">Melofy</span>
+        </div>
+        <p>Android Offline Music Player &bull; Built by <a href="https://bestminders.github.io/" class="text-[#A67C00] hover:underline font-semibold">Best Minders</a></p>
+      </div>
+      <div class="flex flex-wrap items-center gap-6 font-medium">
+        <a href="./" class="hover:text-white transition-colors">Home</a>
+        <a href="features.html" class="hover:text-white transition-colors">Features</a>
+        <a href="faq.html" class="hover:text-white transition-colors">FAQ</a>
+        <a href="privacy" class="hover:text-white transition-colors">Privacy Policy</a>
+        <a href="mailto:bestminders@gmail.com" class="hover:text-white transition-colors">bestminders@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
